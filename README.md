@@ -16,14 +16,14 @@ I am a backend specialist and platform engineer with **5 years of commercial exp
 ### Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#130](https://github.com/testwithsuraj/kunji/pull/130) in [testwithsuraj/kunji](https://github.com/testwithsuraj/kunji)
-2. 🗣 Commented on [#7](https://github.com/AlbertSabirzianov/Asterix/pull/7#issuecomment-7141669485) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
-3. 🗣 Commented on [#7](https://github.com/AlbertSabirzianov/Asterix/pull/7#issuecomment-7141660577) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
-4. 🗣 Commented on [#19](https://github.com/AlbertSabirzianov/Asterix/pull/19#issuecomment-7141631268) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
-5. ℹ️ Labeled issue [#20](https://github.com/AlbertSabirzianov/Asterix/issues/20) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
-6. ❗ Opened issue [#20](https://github.com/AlbertSabirzianov/Asterix/issues/20) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
-7. 🔒 Closed issue [#2](https://github.com/AlbertSabirzianov/docker_cmd/issues/2) in [AlbertSabirzianov/docker_cmd](https://github.com/AlbertSabirzianov/docker_cmd)
-8. 🎉 Merged PR [#127](https://github.com/testwithsuraj/kunji/pull/127) in [testwithsuraj/kunji](https://github.com/testwithsuraj/kunji)
-9. 🎉 Merged PR [#125](https://github.com/testwithsuraj/kunji/pull/125) in [testwithsuraj/kunji](https://github.com/testwithsuraj/kunji)
-10. 💪 Opened PR [#127](https://github.com/testwithsuraj/kunji/pull/127) in [testwithsuraj/kunji](https://github.com/testwithsuraj/kunji)
+1. 🎉 Merged PR [#130](https://github.com/testwithsuraj/kunji/pull/130) in [testwithsuraj/kunji](https://github.com/testwithsuraj/kunji)
+2. 💪 Opened PR [#130](https://github.com/testwithsuraj/kunji/pull/130) in [testwithsuraj/kunji](https://github.com/testwithsuraj/kunji)
+3. 🗣 Commented on [#7](https://github.com/AlbertSabirzianov/Asterix/pull/7#issuecomment-7141669485) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
+4. 🗣 Commented on [#7](https://github.com/AlbertSabirzianov/Asterix/pull/7#issuecomment-7141660577) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
+5. 🗣 Commented on [#19](https://github.com/AlbertSabirzianov/Asterix/pull/19#issuecomment-7141631268) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
+6. ℹ️ Labeled issue [#20](https://github.com/AlbertSabirzianov/Asterix/issues/20) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
+7. ❗ Opened issue [#20](https://github.com/AlbertSabirzianov/Asterix/issues/20) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
+8. 🔒 Closed issue [#2](https://github.com/AlbertSabirzianov/docker_cmd/issues/2) in [AlbertSabirzianov/docker_cmd](https://github.com/AlbertSabirzianov/docker_cmd)
+9. 🎉 Merged PR [#127](https://github.com/testwithsuraj/kunji/pull/127) in [testwithsuraj/kunji](https://github.com/testwithsuraj/kunji)
+10. 🎉 Merged PR [#125](https://github.com/testwithsuraj/kunji/pull/125) in [testwithsuraj/kunji](https://github.com/testwithsuraj/kunji)
 <!--END_SECTION:activity-->
