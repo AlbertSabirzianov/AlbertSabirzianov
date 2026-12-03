@@ -16,14 +16,14 @@ I am a backend specialist and platform engineer with **5 years of commercial exp
 ### Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#22](https://github.com/AlbertSabirzianov/Asterix/issues/22#issuecomment-7325860553) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
-2. 🔒 Closed issue [#68](https://github.com/AlbertSabirzianov/Asterix/issues/68) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
-3. 🗣 Commented on [#58](https://github.com/AlbertSabirzianov/Asterix/issues/58#issuecomment-7321599782) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
-4. ℹ️ Labeled issue [#68](https://github.com/AlbertSabirzianov/Asterix/issues/68) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
-5. ❗ Opened issue [#68](https://github.com/AlbertSabirzianov/Asterix/issues/68) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
-6. 🗣 Commented on [#67](https://github.com/AlbertSabirzianov/Asterix/pull/67#issuecomment-7320902045) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
-7. 🔒 Closed issue [#45](https://github.com/AlbertSabirzianov/Asterix/issues/45) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
-8. 🎉 Merged PR [#67](https://github.com/AlbertSabirzianov/Asterix/pull/67) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
-9. 🔒 Closed issue [#57](https://github.com/AlbertSabirzianov/Asterix/issues/57) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
-10. 🔒 Closed issue [#40](https://github.com/AlbertSabirzianov/Asterix/issues/40) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
+1. ❌ Closed PR [#94](https://github.com/AlbertSabirzianov/Asterix/pull/94) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
+2. 🗣 Commented on [#83](https://github.com/AlbertSabirzianov/Asterix/issues/83#issuecomment-7350434165) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
+3. 🔒 Closed issue [#80](https://github.com/AlbertSabirzianov/Asterix/issues/80) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
+4. ❗ Opened issue [#83](https://github.com/AlbertSabirzianov/Asterix/issues/83) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
+5. ℹ️ Labeled issue [#83](https://github.com/AlbertSabirzianov/Asterix/issues/83) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
+6. 🗣 Commented on [#80](https://github.com/AlbertSabirzianov/Asterix/issues/80#issuecomment-7343990071) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
+7. ℹ️ Labeled issue [#80](https://github.com/AlbertSabirzianov/Asterix/issues/80) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
+8. ℹ️ Labeled issue [#80](https://github.com/AlbertSabirzianov/Asterix/issues/80) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
+9. ❗ Opened issue [#80](https://github.com/AlbertSabirzianov/Asterix/issues/80) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
+10. ❌ Closed PR [#78](https://github.com/AlbertSabirzianov/Asterix/pull/78) in [AlbertSabirzianov/Asterix](https://github.com/AlbertSabirzianov/Asterix)
 <!--END_SECTION:activity-->
