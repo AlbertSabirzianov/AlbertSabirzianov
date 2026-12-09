@@ -16,14 +16,14 @@ I am a backend specialist and platform engineer with **5 years of commercial exp
 ### Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#6](https://github.com/AlbertSabirzianov/grabline/issues/6) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
-2. 🗣 Commented on [#3](https://github.com/AlbertSabirzianov/grabline/pull/3#issuecomment-7486063043) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
-3. ℹ️ Labeled issue [#6](https://github.com/AlbertSabirzianov/grabline/issues/6) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
-4. ℹ️ Labeled issue [#6](https://github.com/AlbertSabirzianov/grabline/issues/6) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
-5. ℹ️ Labeled issue [#5](https://github.com/AlbertSabirzianov/grabline/issues/5) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
-6. ℹ️ Labeled issue [#5](https://github.com/AlbertSabirzianov/grabline/issues/5) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
-7. ❗ Opened issue [#5](https://github.com/AlbertSabirzianov/grabline/issues/5) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
-8. ℹ️ Labeled issue [#4](https://github.com/AlbertSabirzianov/grabline/issues/4) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
-9. ❗ Opened issue [#4](https://github.com/AlbertSabirzianov/grabline/issues/4) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
-10. 🔒 Closed issue [#1](https://github.com/AlbertSabirzianov/grabline/issues/1) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
+1. ℹ️ Labeled issue [#10](https://github.com/AlbertSabirzianov/grabline/issues/10) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
+2. ℹ️ Labeled issue [#10](https://github.com/AlbertSabirzianov/grabline/issues/10) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
+3. ❗ Opened issue [#10](https://github.com/AlbertSabirzianov/grabline/issues/10) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
+4. ℹ️ Labeled issue [#9](https://github.com/AlbertSabirzianov/grabline/issues/9) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
+5. ℹ️ Labeled issue [#9](https://github.com/AlbertSabirzianov/grabline/issues/9) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
+6. ❗ Opened issue [#9](https://github.com/AlbertSabirzianov/grabline/issues/9) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
+7. ❗ Opened issue [#8](https://github.com/AlbertSabirzianov/grabline/issues/8) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
+8. ℹ️ Labeled issue [#8](https://github.com/AlbertSabirzianov/grabline/issues/8) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
+9. ❗ Opened issue [#7](https://github.com/AlbertSabirzianov/grabline/issues/7) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
+10. ℹ️ Labeled issue [#7](https://github.com/AlbertSabirzianov/grabline/issues/7) in [AlbertSabirzianov/grabline](https://github.com/AlbertSabirzianov/grabline)
 <!--END_SECTION:activity-->
